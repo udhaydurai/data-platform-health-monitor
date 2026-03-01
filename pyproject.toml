@@ -1,0 +1,10 @@
+[project]
+name = "data-platform-health-monitor"
+version = "1.0.0"
+description = "Real-time data platform health monitoring dashboard with self-healing pipelines"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
